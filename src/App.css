@@ -1,0 +1,89 @@
+body{
+  background-color:#58b0e3;
+  margin:0;
+  padding:0;
+  color:rgb(0, 0, 0);
+  font-family: Arial, Helvetica, sans-serif;
+  text-align:center;
+  justify-content: center
+}
+
+.App-logo{
+  height: 20vmin;
+  margin: 0;
+  padding: 0;
+}
+
+.Heading{
+  margin: 0;
+  padding: 0;
+}
+
+.desc{
+  margin-top: 0;
+  padding: 0;
+  font-weight: normal;
+}
+
+.inputBox{
+  padding:10px;
+  width:300px;
+  border-radius:5px;
+  border:none;
+  font-size:18px;
+  color: black;
+  font-weight: bold;
+  margin:15px 15px;
+  background-color: aliceblue;
+}
+
+.btn{
+  padding:8px 13px;
+  font-size:16px;
+  border-radius:5px;
+  border:none;
+  cursor:pointer;
+  background-color: #005eff;
+  color:white;
+  font-weight: bold;
+}
+
+.temperature{
+  font-size:100px;
+  margin-top:5px;
+  font-weight: bold;
+}
+
+.cityName{
+  font-size:30px;
+  margin:0px;
+  font-weight: bold;
+}
+
+.description{
+  font-size:25px;
+  margin:0px;
+  font-weight: bold;
+}
+
+@media (max-width: 600px) {
+  .inputBox{
+    width:80%;
+  }
+}
+
+.weatherDetails {
+  display: inline-block;
+  background-color: rgba(255, 255, 255, 0.9); 
+  padding: 20px 40px;
+  border-radius: 15px;
+  box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+  margin-top: 30px;
+  text-align: center;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.weatherDetails:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
