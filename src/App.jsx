@@ -6,7 +6,7 @@ import './App.css'
 function App() {
   const [city, setCity] = useState("");
   const [weather, setWeather] = useState("");
-  const apikey='89c719a2999943dbb13140af87d5c2f7';
+  const apikey = import.meta.env.VITE_WEATHER_API_KEY;
 
   useEffect(() => {
     document.title = "My Weather App";
