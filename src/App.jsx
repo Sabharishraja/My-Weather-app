@@ -15,7 +15,7 @@ function App() {
   }, [city]);
 
   function search() {
-    axios.get(`http://api.weatherstack.com/current?access_key=${apikey}&query=${city}`)
+    axios.get(`https://api.weatherstack.com/current?access_key=${apikey}&query=${city}`)
       .then((response) => {
         setWeather(response.data);
       })
