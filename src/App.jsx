@@ -45,6 +45,9 @@ function App() {
   )
   }
 </div> 
+<div className='footer'> 
+  <p>Developed by Sabharishraja@{new Date().getFullYear()}</p>
+</div>
     </>
   )
 }

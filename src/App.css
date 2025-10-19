@@ -74,16 +74,103 @@ body{
 
 .weatherDetails {
   display: inline-block;
-  background-color: rgba(255, 255, 255, 0.9); 
+  background-color: #85b2ff; 
   padding: 20px 40px;
   border-radius: 15px;
   box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
   margin-top: 30px;
   text-align: center;
   transition: transform 0.3s ease, box-shadow 0.3s ease;
+  margin-bottom: 50px ;
 }
 
 .weatherDetails:hover {
   transform: translateY(-5px);
   box-shadow: 0 12px 24px rgba(0, 0, 0, 0.4);
+}
+
+.footer {
+  width: 100%;
+  height: 35px;
+  background-color:  #005eff; 
+  color: #ffffff;            
+  text-align: center;        
+  font-size: 14px;           
+  position: fixed;           
+  bottom: 0;                 
+  left: 0;                   
+  width: 100%;               
+  z-index: 10;             
+}
+
+/* Base styles already defined above... */
+
+/* Adjustments for tablets and small screens */
+@media (max-width: 900px) {
+  .temperature {
+    font-size: 70px;
+  }
+
+  .cityName {
+    font-size: 25px;
+  }
+
+  .description {
+    font-size: 20px;
+  }
+
+  .weatherDetails {
+    padding: 15px 30px;
+    margin-top: 20px;
+    margin-bottom: 40px;
+  }
+
+  .inputBox {
+    width: 70%;
+    font-size: 16px;
+    padding: 8px;
+  }
+
+  .btn {
+    font-size: 14px;
+    padding: 6px 10px;
+  }
+}
+
+/* Adjustments for mobile phones */
+@media (max-width: 600px) {
+  .temperature {
+    font-size: 50px;
+  }
+
+  .cityName {
+    font-size: 20px;
+  }
+
+  .description {
+    font-size: 18px;
+  }
+
+  .weatherDetails {
+    padding: 10px 20px;
+    margin-top: 15px;
+    margin-bottom: 30px;
+  }
+
+  .inputBox {
+    width: 80%;
+    font-size: 14px;
+    padding: 6px;
+  }
+
+  .btn {
+    font-size: 12px;
+    padding: 5px 8px;
+  }
+
+  .footer {
+    font-size: 12px;
+    height: 30px;
+    line-height: 30px;
+  }
 }
